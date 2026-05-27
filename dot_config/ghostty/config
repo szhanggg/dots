@@ -1,0 +1,27 @@
+font-family = "SFMono Regular Nerd Font Complete"
+font-feature = -calt
+font-feature = -dlig
+font-feature = -liga
+
+font-size = 14
+
+background-opacity = 0.85
+background-blur-radius = 40
+
+theme = Kanagawa Dragon
+
+# macos-titlebar-style = "hidden"
+
+macos-non-native-fullscreen = true
+
+window-padding-x = 10
+window-padding-y = 10
+
+window-padding-color = "background"
+
+keybind = ctrl+h=goto_split:left
+keybind = ctrl+j=goto_split:down
+keybind = ctrl+k=goto_split:up
+keybind = ctrl+l=goto_split:right
+keybind = ctrl+'=new_split:right
+keybind = ctrl+shift+'=new_split:down

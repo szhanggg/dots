@@ -1,0 +1,20 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR ZO_CMD:zo
+SETUVAR Z_CMD:z
+SETUVAR Z_DATA:/Users/stephen/\x2elocal/share/z/data
+SETUVAR Z_DATA_DIR:/Users/stephen/\x2elocal/share/z
+SETUVAR Z_EXCLUDE:\x5e/Users/stephen\x24
+SETUVAR __fish_initialized:4300
+SETUVAR _fisher_dracula_2F_fish_files:\x7e/\x2econfig/fish/themes/Dracula\x20Official\x2etheme\x1e\x7e/\x2econfig/fish/conf\x2ed/dracula\x2efish
+SETUVAR _fisher_jethrokuan_2F_z_files:\x7e/\x2econfig/fish/functions/__z\x2efish\x1e\x7e/\x2econfig/fish/functions/__z_add\x2efish\x1e\x7e/\x2econfig/fish/functions/__z_clean\x2efish\x1e\x7e/\x2econfig/fish/functions/__z_complete\x2efish\x1e\x7e/\x2econfig/fish/conf\x2ed/z\x2efish
+SETUVAR _fisher_jorgebucaran_2F_fisher_files:\x7e/\x2econfig/fish/functions/fisher\x2efish\x1e\x7e/\x2econfig/fish/completions/fisher\x2efish
+SETUVAR _fisher_jorgebucaran_2F_hydro_files:\x7e/\x2econfig/fish/functions/fish_mode_prompt\x2efish\x1e\x7e/\x2econfig/fish/functions/fish_prompt\x2efish\x1e\x7e/\x2econfig/fish/conf\x2ed/hydro\x2efish
+SETUVAR _fisher_plugins:jorgebucaran/fisher\x1edracula/fish\x1ejorgebucaran/hydro\x1ejethrokuan/z
+SETUVAR _fisher_upgraded_to_4_4:\x1d
+SETUVAR _hydro_git_20111:\x1d
+SETUVAR _hydro_git_41771:master\u2022\x20
+SETUVAR _hydro_git_82059:\x1d
+SETUVAR _hydro_git_83758:\x1d
+SETUVAR _hydro_git_90652:main\u2022\x20
+SETUVAR fish_greeting:

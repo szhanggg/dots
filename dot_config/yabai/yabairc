@@ -1,0 +1,117 @@
+#!/usr/bin/env sh
+
+#═══════════════════════════════════════════════════════════════
+# CLEAN STATE (reload-safe)
+#═══════════════════════════════════════════════════════════════
+
+yabai -m signal --remove '*'
+yabai -m rule --remove '*'
+
+sudo yabai --load-sa
+yabai -m signal --add event=dock_did_restart action="sudo yabai --load-sa"
+
+#═══════════════════════════════════════════════════════════════
+# SKETCHYBAR
+#═══════════════════════════════════════════════════════════════
+
+pkill -x sketchybar
+
+sketchybar &
+
+#═══════════════════════════════════════════════════════════════
+# CORE ENGINE
+#═══════════════════════════════════════════════════════════════
+
+yabai -m config layout bsp
+yabai -m config auto_balance off
+yabai -m config window_placement second_child
+yabai -m config window_insertion_point focused
+yabai -m config split_ratio 0.50
+
+#═══════════════════════════════════════════════════════════════
+# BREATHING SYSTEM (1512×982 optimized)
+#═══════════════════════════════════════════════════════════════
+# 34px bar + 20 air = 54
+# 30px side rhythm = modern cinematic balance
+
+yabai -m config top_padding 20
+yabai -m config bottom_padding 20
+yabai -m config left_padding 20
+yabai -m config right_padding 20
+yabai -m config window_gap 20
+
+#═══════════════════════════════════════════════════════════════
+# FILMIC ANIMATION (120Hz sweet spot)
+#═══════════════════════════════════════════════════════════════
+
+yabai -m config window_opacity_duration 0.14
+
+#═══════════════════════════════════════════════════════════════
+# DEPTH STAGING (subtle, not muddy)
+#═══════════════════════════════════════════════════════════════
+
+yabai -m config window_opacity on
+yabai -m config active_window_opacity 1
+yabai -m config normal_window_opacity 0.94
+
+yabai -m config window_shadow off
+
+#═══════════════════════════════════════════════════════════════
+# FOCUS BEHAVIOR (intentional only)
+#═══════════════════════════════════════════════════════════════
+
+yabai -m config focus_follows_mouse off
+yabai -m config mouse_follows_focus off
+
+yabai -m config mouse_modifier alt
+yabai -m config mouse_action1 move
+yabai -m config mouse_action2 resize
+yabai -m config mouse_drop_action swap
+
+#═══════════════════════════════════════════════════════════════
+# FLOAT FIRST POLICY (controlled)
+#═══════════════════════════════════════════════════════════════
+# Float normal windows only.
+# Avoids breaking system popups & transient panels.
+
+yabai -m rule --add app=".*" title=".*" manage=off sub-layer=normal
+
+#═══════════════════════════════════════════════════════════════
+# STAGED TILING (when composition demands it)
+#═══════════════════════════════════════════════════════════════
+
+# source "$HOME/.config/yabai/persistent_rules.sh"
+#
+# yabai -m signal --add event=window_created action='
+#   RULES_FILE="$HOME/.config/yabai/persistent_rules.sh"
+#
+#   window_info=$(yabai -m query --windows --window $YABAI_WINDOW_ID)
+#
+#   can_resize=$(echo "$window_info" | jq ".[\"can-resize\"]")
+#   [ "$can_resize" != "false" ] && exit 0
+#
+#   app=$(echo "$window_info" | jq -r ".app")
+#   title=$(echo "$window_info" | jq -r ".title")
+#
+#   [ -z "$app" ] && exit 0
+#   [ -z "$title" ] && exit 0
+#
+#   rule_string=$(printf "yabai -m rule --add app=\"%s\" title=\"%s\" manage=off" "$app" "$title")
+#
+#   grep -qF "$rule_string" "$RULES_FILE" && exit 0
+#
+#   yabai -m rule --add app="$app" title="$title" manage=off
+#   printf "%s\\n" "$rule_string" >> "$RULES_FILE"
+# '
+
+yabai -m rule --add app="^Ghostty$" manage=on
+yabai -m rule --add app="^Helium$" manage=on
+yabai -m rule --add app="^Messages$" manage=on
+yabai -m rule --add app="^Mail$" manage=on
+yabai -m rule --add app="^Discord$" manage=on
+yabai -m rule --add app="^sioyek$" manage=on
+yabai -m rule --add app="^Things$" manage=on
+yabai -m rule --add app="^Logseq$" manage=on
+yabai -m rule --add app="^Brave Browser$" manage=on
+
+echo "yabai: cinematic floating elegance (precision) loaded"

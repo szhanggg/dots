@@ -1,0 +1,7 @@
+0000000000000000000000000000000000000000 a6763ad7a93f0bb2ee1af81b339abe1e83288c8d Stephen <stephen@Stephens-MacBook-Pro.local> 1768226672 -0500	commit (initial): initial flake
+a6763ad7a93f0bb2ee1af81b339abe1e83288c8d 452873a3a848043559377368475526a1e66b40a7 Stephen <stephen@Stephens-MacBook-Pro.local> 1768456220 -0500	commit: before emacs
+452873a3a848043559377368475526a1e66b40a7 d6b5d0273f92eb6e2a424fbd0e66e764bf3ab0d9 Stephen <stephen@Stephens-MacBook-Pro-4.local> 1770398533 -0500	commit: modulized
+d6b5d0273f92eb6e2a424fbd0e66e764bf3ab0d9 f44e0d9730b791bd6966acb39bd35cb7f085a252 szhanggg <stevez9101@gmail.com> 1771397384 -0500	commit: updates
+f44e0d9730b791bd6966acb39bd35cb7f085a252 09a8cf22505a241a0ad3c7567816552396ded73e szhanggg <stevez9101@gmail.com> 1771463300 -0500	commit: emacs
+09a8cf22505a241a0ad3c7567816552396ded73e efa6e250aa6b733ca44cd77f70fdeb2161cdc00c szhanggg <stevez9101@gmail.com> 1771463317 -0500	commit: moved emacs
+efa6e250aa6b733ca44cd77f70fdeb2161cdc00c 3718a0808c073f5131ce5924d2aee3f734f3910d szhanggg <stevez9101@gmail.com> 1771472030 -0500	commit: added env variables

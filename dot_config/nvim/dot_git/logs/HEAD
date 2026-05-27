@@ -1,0 +1,10 @@
+0000000000000000000000000000000000000000 61fa97908c24429cebafa46a54f4ec6468a715a8 szhanggg <stevez9101@gmail.com> 1772486465 -0500	commit (initial): Initial config
+61fa97908c24429cebafa46a54f4ec6468a715a8 3b028649c4150d5e6a8a2e0f719ce797f6fc5454 szhanggg <stevez9101@gmail.com> 1772686641 -0500	commit: Added certain lsps
+3b028649c4150d5e6a8a2e0f719ce797f6fc5454 e7a84899a5ebd2132e8f8e9394fc78cea486d2a3 szhanggg <stevez9101@gmail.com> 1772686930 -0500	commit: Added README and removed statusline
+e7a84899a5ebd2132e8f8e9394fc78cea486d2a3 31be662d6e682ff0940b4fc27914bceecd891fdc szhanggg <stevez9101@gmail.com> 1772689965 -0500	commit: Added CP snippets
+31be662d6e682ff0940b4fc27914bceecd891fdc 12942c7366a829c3b1f0349d9ffe2c77a83c9c1e szhanggg <stevez9101@gmail.com> 1772690734 -0500	commit: Replaced blink with native
+12942c7366a829c3b1f0349d9ffe2c77a83c9c1e 2bd548ac8501eee3f3e4aad9ba4c2c609d01dfcf szhanggg <stevez9101@gmail.com> 1772691062 -0500	commit: stat_files with fzf
+2bd548ac8501eee3f3e4aad9ba4c2c609d01dfcf e58c767f4a191b745ecdff3ad21dd27e64581470 szhanggg <stevez9101@gmail.com> 1772691513 -0500	commit: Switched to nvim-lspconfig and deleted the manual configs
+e58c767f4a191b745ecdff3ad21dd27e64581470 e43c7d8d36eaa1a0013e2ff00b09e7dac04437da szhanggg <stevez9101@gmail.com> 1772739977 -0500	commit: vim-tmux-navigator
+e43c7d8d36eaa1a0013e2ff00b09e7dac04437da bf87d2257568d5693082b0655901ee748214da11 szhanggg <stevez9101@gmail.com> 1776289761 -0400	commit: ok
+bf87d2257568d5693082b0655901ee748214da11 059406a014f9d89a5c73049eeb39b2c71bcaba3d szhanggg <stevez9101@gmail.com> 1776289794 -0400	commit: removed nvim pack lock
